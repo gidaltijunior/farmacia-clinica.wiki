@@ -1,4 +1,3 @@
-# Projeto Cotolengo-Farmácia
 Bem-vindo(a) à Wiki do projeto Cotolengo-farmacia!
 
 As seguintes seções estão/estarão disponíveis:
