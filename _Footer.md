@@ -1,0 +1,1 @@
+Projeto Cotolengo-Farmácia - Copyright (C) 2018  Gidalti Lourenço Junior
