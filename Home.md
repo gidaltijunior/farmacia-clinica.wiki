@@ -1,8 +1,8 @@
-Bem-vindo(a) à Wiki do projeto Cotolengo-farmacia!
+Bem-vindo(a) à Wiki do projeto farmacia-clínica!
 
 As seguintes seções estão/estarão disponíveis:
 
-* Sobre o projeto cotolengo-farmacia
+* Sobre o projeto farmacia-clínica
 * Instalação
 * Processos
 * Manual do usuário
