@@ -1,0 +1,1 @@
+Aqui será descrito o passo-a-passo para se instalar o sistema em um sistema Linux e, quando necessário e houver uma particularidade, em um sistema Windows.
