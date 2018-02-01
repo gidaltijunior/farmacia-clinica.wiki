@@ -8,7 +8,6 @@ As seguintes seções estão/estarão disponíveis:
 * Processos
 * Manual do usuário
 * Manual do desenvolvedor
-* Documentação técnica
 * Regulamentações
 * Licenças de uso
 * Suporte técnico
