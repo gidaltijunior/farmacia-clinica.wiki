@@ -9,4 +9,4 @@ O analista de sistemas ao ouvir sobre o processo, identificou que todos os passo
 
 O projeto Farmácia-clínica nasceu da vontade desse analista de sistemas em ajudar a instituição, respeitando os processos já estabelecidos, os requisitos dos usuários finais, regulamentações, de forma voluntária e gratuita, utilizando somente de ferramentas livres (gratuitas e de código-aberto), também de forma livre, criando assim um programa de computador que não irá somente atender a instituição em questão, mas também ficar disponível para qualquer outra pessoa e/ou instituição a também ter acesso e poder utilizá-lo.
 
-Para saber mais sobre o atual estado do projeto, clique aqui.
+Para saber mais sobre o atual estado do projeto, [clique aqui](https://github.com/gidaltijunior/farmacia-clinica/wiki/Roadmap).
