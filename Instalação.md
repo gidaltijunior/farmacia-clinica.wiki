@@ -1,1 +1,24 @@
 Aqui será descrito o passo-a-passo para se instalar o sistema em um sistema Linux e, quando necessário e houver uma particularidade, em um sistema Windows.
+
+Esse aplicativo utiliza o kit de ferramentas gráficas GTK+ 3.18.3.<br>
+Os bindings do GTK+ 3 com o Python é feito pelo pacote PyGobject.
+
+Para fazer o download do PyGobject siga as instruções no link abaixo (em inglês):<br>
+https://pygobject.readthedocs.io/en/latest/getting_started.html
+
+PyGobject está disponível pelo pip, mas todas as dependências devem estar satisfeitas, caso contrário a instalação falhará.
+
+Esse aplicativo utiliza o banco de dados MongoDB 3.4.<br>
+Os bindings do MongoDB 3.4 com o Python é feito pelo pacote pymongo 3.5.1.
+
+Para fazer o download do MongoDB, acesse:<br>
+https://www.mongodb.com/download-center#community<br>
+e escolha a versão do seu sistema operacional.<br>
+Esse aplicativo pode ou não ser compatível com a versão mais recente do MongoDB, mas foi testado somente na versão 3.4.<br>
+Para fazer o download da versão 3.4, ao entrar no link acima e selecionar o seu sistema operacional, clique em 'All version binaries' para ter acesso a versões anteriores, incluindo a 3.4.
+
+Para fazer o download do pymongo, instale pelo pip digitando no console/terminal:<br>
+pip install pymongo==3.5.1
+
+Para instalar no sistema todo em sistemas Unix, pode ser necessário adicionar 'sudo' na frente:<br>
+sudo pip install pymongo==3.5.1
